@@ -1,0 +1,26 @@
+Below are the key areas what generally EPAM look for Full Stack developer. please brush up on the below concept
+
+JS: Event loop and its phase, Currying, Promises, Deep copy/Shallow copy, Inheritance in ES6, Data Type, Array, Functions, Classes and Oops, Web Worker, Work Thread, Iterators and Generators
+Common web-security knowledge: XSS, CORS, XSRF
+Web Communication Protocols
+Software Engineering Practices
+HTML, CSS
+Typescript:  interfaces, Generic, Omit
+JS & Typescript Performance Optimization
+Design Pattern - Singleton, Microfrontend
+Design principles - DRY,KISS,SOLID
+ReactJS: JSX, Components, Redux, Hook (UseState, UseEffect, UseCallback, useMemo)
+Virtual DOM (concept, keys), Unit Testing, React Security, Routing, recursion
+
+Authentication & Authorization
+Redux Toolkit Query
+State Management
+Understanding on Single SPA or Module Federation
+Basics on CI/CD Pipeline
+Code Quality , tools Sonar, EsLint
+Webpack - Code Splitting 
+	Optimization
+	Loaders, Plugins why/what/how
+SCSS styles
+
+Node: Micro & Macro task , Cluster Module, Child Process ,  Worker-thread, Event Emitter,fork & spawn, Error handling, Phases of event-loop, Middlewares, Handing request, response, query, params, Nest.JS

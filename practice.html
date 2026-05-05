@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="loginForm">
+        <label for="username"> username:</label>
+        <input type="text" id="username" name="username" required>
+        <br>
+        <span id="usernameError" style="color:red; display:none;">Please enter a valid username.</span>
+        <label for="password"> password:</label>
+        <input type="password" id="password" name="password" required>
+        <span id="passwordError" style="color:red; display:none;">Please enter a valid password.</span>
+        <br>
+        <input type="submit" value="login">
+        <br>
+    </form>
+    <script src="jsScriptfile.js"></script>
+</body>
+</html>

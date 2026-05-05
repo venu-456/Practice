@@ -1,0 +1,4 @@
+mongodb+srv://venugopal:PWTt50qOm8a1QRir@venucluster.x6tv37i.mongodb.net/
+mongoDb
+username: venugopal
+pw: PWTt50qOm8a1QRir
